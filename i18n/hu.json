@@ -1,0 +1,8 @@
+{
+	"@metadata": {
+		"authors": [
+			"Dj"
+		]
+	},
+	"elastica-desc": "Alapvető [https://www.elastic.co/ Elasticsearch]-funkciókat biztosít más kiterjesztések számára az [https://elastica.io/ Elastica] könyvtár rendelkezésre bocsátásával."
+}
